@@ -239,7 +239,6 @@ class SceneManager extends SceneBase{
 			break;
 		case SCENE_ADV :
 			var scene = getScene(_scene);
-			// Load the save file
 			scene.load(file);
 			break;
 		case SCENE_ALBUM :
